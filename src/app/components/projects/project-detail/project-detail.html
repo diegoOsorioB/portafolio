@@ -1,0 +1,689 @@
+<section class="project-detail">
+
+    <div class="container">
+
+        <a
+            routerLink="/"
+            class="back">
+
+            ← Volver al Portafolio
+
+        </a>
+
+        <span class="badge">
+            Proyecto Principal
+        </span>
+
+        <h1>
+            IDMUSIC
+        </h1>
+
+        <h2>
+            Sistema de Cotización para Eventos Sociales
+        </h2>
+
+        <p class="project-description">
+
+            Plataforma web desarrollada utilizando Angular,
+            Spring Boot y una arquitectura de microservicios
+            para gestionar cotizaciones, clientes,
+            inventario y servicios.
+
+        </p>
+
+    </div>
+
+    <div class="stack">
+
+        <span>Java</span>
+        <span>Spring Boot</span>
+        <span>Angular</span>
+        <span>Microservicios</span>
+        <span>Docker</span>
+        <span>AWS</span>
+        <span>JWT</span>
+
+    </div>
+
+    <div class="actions">
+
+        <a href="https://github.com/NancyChvz/IDMusic" target="_blank">
+            Ver Código
+        </a>
+
+        <a
+            href="#architecture"
+            (click)="scrollTo('architecture'); $event.preventDefault()">
+
+            Arquitectura
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<nav class="project-nav">
+
+    <div class="project-nav-container">
+
+        <button
+            type="button"
+            (click)="scrollTo('overview')">
+
+            Descripción
+
+        </button>
+
+        <button
+            type="button"
+            (click)="scrollTo('architecture')">
+
+            Arquitectura
+
+        </button>
+
+        <button
+            type="button"
+            (click)="scrollTo('microservices')">
+
+            Microservicios
+
+        </button>
+
+        <button
+            type="button"
+            (click)="scrollTo('screenshots')">
+
+            Capturas
+
+        </button>
+
+        <button
+            type="button"
+            (click)="scrollTo('results')">
+
+            Resultados
+
+        </button>
+
+    </div>
+
+</nav>
+
+
+<section
+    id="overview"
+    class="detail-section">
+
+    <div class="section-container">
+
+        <span class="section-label">
+            SOBRE EL PROYECTO
+        </span>
+
+        <h2>
+            Descripción del Proyecto
+        </h2>
+
+        <p>
+
+            IDMUSIC es una plataforma web desarrollada para
+            centralizar la gestión de eventos sociales y
+            facilitar la creación de cotizaciones.
+
+        </p>
+
+        <p>
+
+            El sistema permite administrar clientes,
+            servicios, paquetes, inventario y cotizaciones
+            desde una misma plataforma, reemplazando procesos
+            manuales realizados mediante hojas de cálculo
+            y archivos compartidos.
+
+        </p>
+
+        <div class="overview-grid">
+
+            <div class="info-card">
+
+                <span class="info-icon">⚙️</span>
+
+                <h3>
+                    Gestión
+                </h3>
+
+                <p>
+                    Administración centralizada de servicios,
+                    paquetes, clientes e inventarios.
+                </p>
+
+            </div>
+
+            <div class="info-card">
+
+                <span class="info-icon">📊</span>
+
+                <h3>
+                    Cotizaciones
+                </h3>
+
+                <p>
+                    Creación y seguimiento de cotizaciones
+                    para diferentes tipos de eventos.
+                </p>
+
+            </div>
+
+            <div class="info-card">
+
+                <span class="info-icon">🚀</span>
+
+                <h3>
+                    Escalabilidad
+                </h3>
+
+                <p>
+                    Arquitectura basada en microservicios
+                    para facilitar el crecimiento del sistema.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section
+    id="architecture"
+    class="detail-section">
+
+    <div class="section-container">
+
+        <span class="section-label">
+            ARQUITECTURA
+        </span>
+
+        <h2>
+            Arquitectura de Microservicios
+        </h2>
+
+        <p>
+
+            La aplicación fue diseñada utilizando una
+            arquitectura basada en microservicios, donde
+            cada servicio es independiente y se comunica
+            mediante APIs REST, permitiendo escalabilidad,
+            mantenimiento y despliegue independiente.
+
+        </p>
+
+
+        <div class="architecture-diagram">
+
+            <div class="node frontend">
+
+                Angular 20
+
+            </div>
+
+
+            <div class="vertical-line"></div>
+
+
+            <div class="node gateway">
+
+                Nginx / API Gateway
+
+            </div>
+
+
+            <div class="vertical-line"></div>
+
+
+            <div class="services-row">
+
+                <div class="service-card">
+                    🔐 Auth
+                </div>
+
+                <div class="service-card">
+                    👤 Clientes
+                </div>
+
+                <div class="service-card">
+                    📦 Inventario
+                </div>
+
+            </div>
+
+
+            <div class="services-row">
+
+                <div class="service-card">
+                    🎵 Servicios
+                </div>
+
+                <div class="service-card">
+                    📚 Paquetes
+                </div>
+
+                <div class="service-card">
+                    🧾 Cotizaciones
+                </div>
+
+            </div>
+
+
+            <div class="vertical-line"></div>
+
+
+            <div class="node database">
+
+                MySQL
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section
+    id="microservices"
+    class="detail-section">
+
+    <div class="section-container">
+
+        <span class="section-label">
+            BACKEND
+        </span>
+
+        <h2>
+            Microservicios Desarrollados
+        </h2>
+
+        <p>
+
+            Diseñé y desarrollé los seis microservicios que conforman
+            el backend de IDMUSIC. Cada servicio fue implementado
+            siguiendo una separación de responsabilidades y expuesto
+            mediante APIs REST para permitir la comunicación entre
+            los diferentes componentes del sistema.
+
+        </p>
+
+
+        <div class="microservices-grid">
+
+            <article class="micro-card">
+
+                <div class="micro-icon">
+                    🔐
+                </div>
+
+                <h3>
+                    Auth Service
+                </h3>
+
+                <p>
+
+                    Gestión de autenticación y autorización
+                    mediante JWT.
+
+                </p>
+
+                <div class="micro-tags">
+
+                    <span>Spring Boot</span>
+                    <span>JWT</span>
+                    <span>REST</span>
+
+                </div>
+                <span class="micro-role">
+                    Desarrollo: Backend
+                </span>
+
+            </article>
+
+            <article class="micro-card">
+
+                <div class="micro-icon">
+                    👤
+                </div>
+
+                <h3>
+                    Clientes Service
+                </h3>
+
+                <p>
+
+                    Administración de clientes,
+                    direcciones y contactos.
+
+                </p>
+
+                <div class="micro-tags">
+
+                    <span>Spring Boot</span>
+                    <span>MySQL</span>
+                    <span>CRUD</span>
+
+                </div>
+
+                <span class="micro-role">
+                    Desarrollo: Backend
+                </span>
+
+            </article>
+
+
+            <article class="micro-card">
+
+                <div class="micro-icon">
+                    📦
+                </div>
+
+                <h3>
+                    Inventario Service
+                </h3>
+
+                <p>
+
+                    Control de materiales, existencias
+                    y reservas para eventos.
+
+                </p>
+
+                <div class="micro-tags">
+
+                    <span>Spring Boot</span>
+                    <span>Docker</span>
+                    <span>MySQL</span>
+
+                </div>
+
+                <span class="micro-role">
+                    Desarrollo: Backend
+                </span>
+
+            </article>
+
+            <article class="micro-card">
+
+                <div class="micro-icon">
+                    🎵
+                </div>
+
+                <h3>
+                    Servicios Service
+                </h3>
+
+                <p>
+
+                    Gestión de servicios y catálogos
+                    disponibles para cotizaciones.
+
+                </p>
+
+                <div class="micro-tags">
+
+                    <span>Spring Boot</span>
+                    <span>MySQL</span>
+                    <span>REST</span>
+
+                </div>
+
+                <span class="micro-role">
+                    Desarrollo: Backend
+                </span>
+
+            </article>
+
+            <article class="micro-card">
+
+                <div class="micro-icon">
+                    📚
+                </div>
+
+                <h3>
+                    Paquetes Service
+                </h3>
+
+                <p>
+
+                    Administración de paquetes y
+                    composición de servicios.
+
+                </p>
+
+                <div class="micro-tags">
+
+                    <span>Spring Boot</span>
+                    <span>MySQL</span>
+                    <span>REST</span>
+
+                </div>
+
+                <span class="micro-role">
+                    Desarrollo: Backend
+                </span>
+
+            </article>
+
+
+            <article class="micro-card">
+
+                <div class="micro-icon">
+                    🧾
+                </div>
+
+                <h3>
+                    Cotizaciones Service
+                </h3>
+
+                <p>
+
+                    Generación y seguimiento de
+                    cotizaciones para eventos.
+
+                </p>
+
+                <div class="micro-tags">
+
+                    <span>Spring Boot</span>
+                    <span>MySQL</span>
+                    <span>PDF</span>
+
+                </div>
+
+                <span class="micro-role">
+                    Desarrollo: Backend
+                </span>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+<section
+    id="screenshots"
+    class="detail-section">
+
+    <div class="section-container">
+
+        <span class="section-label">
+            INTERFAZ
+        </span>
+
+        <h2>
+            Capturas del Sistema
+        </h2>
+
+        <p>
+
+           A continuación se muestran algunas de las principales
+            interfaces desarrolladas para el sistema. Mi participación
+            se enfocó principalmente en el desarrollo del backend,
+            siendo responsable de la implementación de los seis
+            microservicios que conforman la arquitectura del sistema.
+            También colaboré en el desarrollo e integración de
+            componentes del frontend utilizando Angular.
+        </p>
+
+
+        <div class="screenshots-grid">
+
+            <div class="screenshot-card">
+
+                <div class="screenshot-placeholder">
+                    <img src="/images/login.png"
+                     alt="">
+                </div>
+
+                <h3>
+                    Login
+                </h3>
+
+            </div>
+
+
+            <div class="screenshot-card">
+
+                <div class="screenshot-placeholder">
+                    <img src="/images/Servicios.png"
+                     alt="">
+                </div>
+
+                <h3>
+                    Gestión de servicios
+                </h3>
+
+            </div>
+
+
+            <div class="screenshot-card">
+
+                <div class="screenshot-placeholder">
+                     <img src="/images/registrarServicios.png"
+                     alt="">
+                </div>
+
+                <h3>
+                    Registrar Servicios
+                </h3>
+
+            </div>
+
+
+            <div class="screenshot-card">
+
+                <div class="screenshot-placeholder">
+                    <img src="/images/inventario.png"
+                     alt="">
+                </div>
+
+                <h3>
+                    Gestion de inventario
+                </h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section
+    id="results"
+    class="detail-section">
+
+    <div class="section-container">
+
+        <span class="section-label">
+            RESULTADOS
+        </span>
+
+        <h2>
+            Resultados del Proyecto
+        </h2>
+
+        <p>
+
+            La implementación del sistema permitió
+            centralizar diferentes procesos relacionados
+            con la gestión de eventos y cotizaciones.
+
+        </p>
+
+
+        <div class="results-grid">
+
+
+            <div class="result-card">
+
+                <strong>
+                    6
+                </strong>
+
+                <span>
+                    Microservicios
+                </span>
+
+            </div>
+
+
+            <div class="result-card">
+
+                <strong>
+                    REST
+                </strong>
+
+                <span>
+                    Comunicación entre servicios
+                </span>
+
+            </div>
+
+
+            <div class="result-card">
+
+                <strong>
+                    JWT
+                </strong>
+
+                <span>
+                    Autenticación
+                </span>
+
+            </div>
+
+
+            <div class="result-card">
+
+                <strong>
+                    Docker
+                </strong>
+
+                <span>
+                    Contenerización
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>

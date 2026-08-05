@@ -1,0 +1,653 @@
+<section class="project-detail">
+
+    <div class="container">
+
+        <a
+            routerLink="/"
+            class="back">
+
+            ← Volver al Portafolio
+
+        </a>
+
+        <span class="badge">
+            Proyecto Backend
+        </span>
+
+        <h1>
+            Control de Citas Automotriz
+        </h1>
+
+        <h2>
+            Sistema de control de citas para agencias automotrices
+        </h2>
+
+        <p class="project-description">
+
+            Aplicación de escritorio desarrollada en Java para
+            gestionar y dar seguimiento a las citas de clientes
+            en agencias del sector automotriz.
+
+        </p>
+
+    </div>
+
+    <div class="stack">
+
+        <span>Java</span>
+        <span>Oracle 12c</span>
+        <span>JDBC</span>
+        <span>SQL</span>
+        <span>DTO</span>
+        <span>DAO</span>
+        <span>Arquitectura por capas</span>
+
+    </div>
+
+    <div class="actions">
+
+        <a href="https://github.com/MaxBragadoo/ControlCitasIS" target="_blank">
+            Ver Código
+        </a>
+
+        <a
+            href="#architecture"
+            (click)="scrollTo('architecture'); $event.preventDefault()">
+
+            Arquitectura
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<nav class="project-nav">
+
+    <div class="project-nav-container">
+
+        <button
+            type="button"
+            (click)="scrollTo('overview')">
+
+            Descripción
+
+        </button>
+
+        <button
+            type="button"
+            (click)="scrollTo('architecture')">
+
+            Arquitectura
+
+        </button>
+
+        <button
+            type="button"
+            (click)="scrollTo('layers')">
+
+            Capas
+
+        </button>
+
+        <button
+            type="button"
+            (click)="scrollTo('screenshots')">
+
+            Capturas
+
+        </button>
+
+        <button
+            type="button"
+            (click)="scrollTo('results')">
+
+            Resultados
+
+        </button>
+
+    </div>
+
+</nav>
+
+
+<section
+    id="overview"
+    class="detail-section">
+
+    <div class="section-container">
+
+        <span class="section-label">
+            SOBRE EL PROYECTO
+        </span>
+
+        <h2>
+            Descripción del Proyecto
+        </h2>
+
+        <p>
+
+            El sistema fue desarrollado como una aplicación de
+            escritorio orientada a la gestión y seguimiento de
+            citas en agencias del sector automotriz.
+
+        </p>
+
+        <p>
+
+            La aplicación permite administrar la información
+            relacionada con las citas de los clientes, facilitando
+            el registro, consulta y actualización de los datos
+            mediante una interfaz gráfica conectada a una base
+            de datos Oracle.
+
+        </p>
+
+
+        <div class="overview-grid">
+
+            <div class="info-card">
+
+                <span class="info-icon">
+                    📅
+                </span>
+
+                <h3>
+                    Gestión de citas
+                </h3>
+
+                <p>
+
+                    Registro, consulta y actualización
+                    de citas de clientes.
+
+                </p>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <span class="info-icon">
+                    🗄️
+                </span>
+
+                <h3>
+                    Persistencia
+                </h3>
+
+                <p>
+
+                    Almacenamiento y consulta de información
+                    mediante Oracle Database.
+
+                </p>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <span class="info-icon">
+                    🧩
+                </span>
+
+                <h3>
+                    Arquitectura
+                </h3>
+
+                <p>
+
+                    Separación de responsabilidades mediante
+                    una arquitectura basada en capas.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section
+    id="architecture"
+    class="detail-section">
+
+    <div class="section-container">
+
+        <span class="section-label">
+            ARQUITECTURA
+        </span>
+
+        <h2>
+            Arquitectura por Capas
+        </h2>
+
+        <p>
+
+            La aplicación fue estructurada mediante una
+            arquitectura por capas para separar las
+            responsabilidades de la interfaz, lógica de negocio
+            y acceso a datos.
+
+        </p>
+
+
+        <div class="architecture-diagram">
+
+            <div class="node frontend">
+                GUI
+            </div>
+
+            <div class="vertical-line"></div>
+
+            <div class="node gateway">
+                Capa de negocio
+            </div>
+
+            <div class="vertical-line"></div>
+
+            <div class="services-row">
+
+                <div class="service-card">
+                    DTO
+                </div>
+
+                <div class="service-card">
+                    DAO
+                </div>
+
+            </div>
+
+            <div class="vertical-line"></div>
+
+            <div class="node database">
+                Oracle 12c
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section
+    id="layers"
+    class="detail-section">
+
+    <div class="section-container">
+
+        <span class="section-label">
+            DESARROLLO
+        </span>
+
+        <h2>
+            Componentes de la Aplicación
+        </h2>
+
+        <p>
+
+            La aplicación utiliza diferentes componentes para
+            mantener separada la presentación, la lógica de
+            negocio, la transferencia de información y el
+            acceso a la base de datos.
+
+        </p>
+
+
+        <div class="microservices-grid">
+
+
+            <article class="micro-card">
+
+                <div class="micro-icon">
+                    🖥️
+                </div>
+
+                <h3>
+                    GUI
+                </h3>
+
+                <p>
+
+                    Interfaz gráfica utilizada para la
+                    interacción del usuario con el sistema
+                    de gestión de citas.
+
+                </p>
+
+                <div class="micro-tags">
+
+                    <span>Java</span>
+                    <span>GUI</span>
+
+                </div>
+
+                <span class="micro-role">
+                    Desarrollo: Aplicación
+                </span>
+
+            </article>
+
+
+            <article class="micro-card">
+
+                <div class="micro-icon">
+                    ⚙️
+                </div>
+
+                <h3>
+                    Capa de negocio
+                </h3>
+
+                <p>
+
+                    Implementación de la lógica necesaria
+                    para gestionar las operaciones relacionadas
+                    con las citas.
+
+                </p>
+
+                <div class="micro-tags">
+
+                    <span>Java</span>
+                    <span>Business Logic</span>
+
+                </div>
+
+                <span class="micro-role">
+                    Desarrollo: Backend
+                </span>
+
+            </article>
+
+
+            <article class="micro-card">
+
+                <div class="micro-icon">
+                    🔄
+                </div>
+
+                <h3>
+                    DTO
+                </h3>
+
+                <p>
+
+                    Objetos utilizados para transportar
+                    información entre las diferentes capas
+                    de la aplicación.
+
+                </p>
+
+                <div class="micro-tags">
+
+                    <span>Java</span>
+                    <span>DTO</span>
+
+                </div>
+
+                <span class="micro-role">
+                    Desarrollo: Backend
+                </span>
+
+            </article>
+
+
+            <article class="micro-card">
+
+                <div class="micro-icon">
+                    🗄️
+                </div>
+
+                <h3>
+                    DAO
+                </h3>
+
+                <p>
+
+                    Componentes encargados de gestionar el
+                    acceso y las operaciones sobre la base
+                    de datos Oracle.
+
+                </p>
+
+                <div class="micro-tags">
+
+                    <span>Java</span>
+                    <span>JDBC</span>
+                    <span>SQL</span>
+
+                </div>
+
+                <span class="micro-role">
+                    Desarrollo: Backend
+                </span>
+
+            </article>
+
+
+            <article class="micro-card">
+
+                <div class="micro-icon">
+                    🏛️
+                </div>
+
+                <h3>
+                    Oracle Database
+                </h3>
+
+                <p>
+
+                    Base de datos utilizada para almacenar
+                    la información relacionada con las citas
+                    y los procesos del sistema.
+
+                </p>
+
+                <div class="micro-tags">
+
+                    <span>Oracle 12c</span>
+                    <span>SQL</span>
+
+                </div>
+
+                <span class="micro-role">
+                    Persistencia de datos
+                </span>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section
+    id="screenshots"
+    class="detail-section">
+
+    <div class="section-container">
+
+        <span class="section-label">
+            INTERFAZ
+        </span>
+
+        <h2>
+            Capturas del Sistema
+        </h2>
+
+        <p>
+
+            Algunas de las principales interfaces de la
+            aplicación de escritorio utilizadas para la
+            gestión y seguimiento de citas.
+
+        </p>
+
+
+        <div class="screenshots-grid">
+
+
+            <div class="screenshot-card">
+
+                <div class="screenshot-placeholder">
+
+                    <img
+                        src="/images/registrarUsuarios.png"
+                        alt="Pantalla principal">
+
+                </div>
+
+                <h3>
+                   Consulta de Usuarios
+                </h3>
+
+            </div>
+
+
+            <div class="screenshot-card">
+
+                <div class="screenshot-placeholder">
+
+                    <img
+                        src="/images/registroDeClientesCS.png"
+                        alt="Registro de citas">
+
+                </div>
+
+                <h3>
+                    Consulta de Citas
+                </h3>
+
+            </div>
+
+
+            <div class="screenshot-card">
+
+                <div class="screenshot-placeholder">
+
+                    <img
+                        src="/images/registroDeVehiculosCS.png"
+                        alt="Consulta de citas">
+
+                </div>
+
+                <h3>
+                    Consulta de Vehiculos
+                </h3>
+
+            </div>
+
+            <div class="screenshot-card">
+
+                <div class="screenshot-placeholder">
+
+                    <img
+                    src="/images/registroDeCitas.png"
+                    alt="login Citas">
+
+                </div>
+
+                <h3>
+                    Consulta de Citas
+                </h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section
+    id="results"
+    class="detail-section">
+
+    <div class="section-container">
+
+        <span class="section-label">
+            RESULTADOS
+        </span>
+
+        <h2>
+            Resultados del Proyecto
+        </h2>
+
+        <p>
+
+            El desarrollo permitió implementar una aplicación
+            de escritorio estructurada y orientada al
+            mantenimiento, utilizando una separación clara
+            entre la interfaz, la lógica de negocio y el acceso
+            a datos.
+
+        </p>
+
+
+        <div class="results-grid">
+
+            <div class="result-card">
+
+                <strong>
+                    Java
+                </strong>
+
+                <span>
+                    Desarrollo de la aplicación
+                </span>
+
+            </div>
+
+
+            <div class="result-card">
+
+                <strong>
+                    Oracle 12c
+                </strong>
+
+                <span>
+                    Persistencia de datos
+                </span>
+
+            </div>
+
+
+            <div class="result-card">
+
+                <strong>
+                    DAO
+                </strong>
+
+                <span>
+                    Acceso a datos
+                </span>
+
+            </div>
+
+
+            <div class="result-card">
+
+                <strong>
+                    DTO
+                </strong>
+
+                <span>
+                    Transferencia de información
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
